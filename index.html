@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo Medical Store, Lucknow — Drug Licence & Weekly Stock</title>
+<style>body{font-family:system-ui,Arial,sans-serif;margin:0;color:#123;background:#f6fbf7}header{background:#0a6b3a;color:#fff;padding:28px 20px}main{max-width:900px;margin:auto;padding:20px}.card{background:#fff;border:1px solid #d8e8dc;border-radius:14px;padding:18px;margin:16px 0}table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #e5eee7;text-align:left}.badge{background:#e7f6ec;color:#0a6b3a;padding:4px 10px;border-radius:99px;font-weight:700}input{width:100%;padding:12px;border:1px solid #bbb;border-radius:10px;box-sizing:border-box}footer{padding:20px;text-align:center;color:#567}.qr{width:130px;height:130px;border:8px solid #123;display:grid;place-items:center;font-weight:800;background:#fff}</style></head>
+<body><header><h1>✚ Demo Medical Store</h1><p>Licensed retail pharmacy • Lucknow, Uttar Pradesh • Open 9 AM – 10 PM</p><p><a style="color:#fff" href="tel:+919999999999">Call / WhatsApp: +91 99999 99999</a></p></header>
+<main>
+<section class="card"><span class="badge">UP FSDA compliance information</span><h2>Drug licence details</h2>
+<p><b>Pharmacy name (as on licence):</b> Demo Medical Store</p><p><b>Drug licence No. (Form 20):</b> UP-LKO-20-XXXXXX &nbsp; <b>(Form 21):</b> UP-LKO-21-XXXXXX</p>
+<p><b>Licence holder:</b> [Owner name]</p><p><b>Licensed premises:</b> [Shop address exactly as on licence], Lucknow, UP</p></section>
+<section class="card"><h2>Registered pharmacist</h2><p>👤 <b>[Pharmacist name]</b> — Photo to be added</p><p>UP State Pharmacy Council registration No.: [XXXXX]</p></section>
+<section class="card"><h2>Medicine stock — updated weekly</h2><p><b>Last updated:</b> <span id="d"></span> (demo data — replace with store's weekly list)</p>
+<input id="q" placeholder="Search medicine / salt…" oninput="f()"><table id="t"><tr><th>Medicine</th><th>Generic / salt</th><th>Status</th></tr>
+<tr><td>Paracetamol 650 mg</td><td>Paracetamol</td><td>✅ In stock</td></tr><tr><td>Cetirizine 10 mg</td><td>Cetirizine</td><td>✅ In stock</td></tr>
+<tr><td>ORS sachet</td><td>Oral rehydration salts</td><td>✅ In stock</td></tr><tr><td>Metformin 500 mg</td><td>Metformin</td><td>Call to confirm</td></tr></table>
+<p><small>Information only. Prescription medicines are dispensed only against a valid prescription at the store. This site does not sell medicines online.</small></p></section>
+<section class="card"><h2>Counter QR code</h2><div class="qr">QR<br>CODE</div><p>Print this page's QR + website address and display at billing counter.</p></section>
+</main><footer>Demo built for UP pharmacy website compliance pitch • Replace all bracketed fields with licence data</footer>
+<script>document.getElementById('d').textContent=new Date().toLocaleDateString('en-IN');function f(){let q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('#t tr').forEach((r,i)=>{if(i)r.style.display=r.textContent.toLowerCase().includes(q)?'':'none'})}</script>
+</body></html>
